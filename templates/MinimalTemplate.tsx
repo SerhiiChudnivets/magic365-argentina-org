@@ -214,266 +214,266 @@ const styles = `
     line-height: 1.6;
   }
 
-  .container { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+  .djb37np9zml7 { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
 
-  .site-header {
+  .s6ybhtqla0y3 {
     position: sticky; top: 0; z-index: 50;
     background: var(--secondary); backdrop-filter: blur(12px);
   }
 
-  .header-content {
+  .xzeeyg9guajf {
     display: flex; align-items: center; justify-content: space-between; padding: 1rem 0;
   }
 
-  .logo { display: flex; align-items: center; gap: 0.5rem; }
-  .logo-image { width: 100%; height: 45px; object-fit: contain; }
-  .logo-text { font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
-  .header-buttons { display: flex; gap: 0.75rem; }
+  .ac4k2askz4bi { display: flex; align-items: center; gap: 0.5rem; }
+  .fn94xx5yubve { width: 100%; height: 45px; object-fit: contain; }
+  .xk2qvgajj2s0 { font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
+  .z6w7ayeubh1v { display: flex; gap: 0.75rem; }
 
-  .burger-button,
-  .nav-close {
+  .og0ydehq2c7o,
+  .znydfcu90wpp {
     display: none; align-items: center; justify-content: center;
     width: 2.5rem; height: 2.5rem; border: 1px solid var(--border);
     border-radius: 0.5rem; background: transparent; color: var(--foreground); cursor: pointer;
   }
 
-  .btn {
+  .hcl6h0cowz29 {
     padding: 0.5rem 1.5rem; font-weight: 600; border-radius: calc(var(--radius) * 1);
     cursor: pointer; transition: all 0.3s; border: none; font-size: 0.95rem;
   }
-  .btn-outline { background: transparent; border: 1px solid var(--primary); color: var(--primary); }
-  .btn-outline:hover { background: var(--primary); color: var(--primary-foreground); }
-  .btn-primary { background: var(--button-bg); color: var(--button-text-color); }
-  .btn-primary:hover { opacity: 0.9; }
-  .btn-lg { padding: 1rem 2rem; font-size: 1.125rem; }
-  .btn-hero { background: var(--cta-bg); box-shadow: 0 0 30px hsla(var(--button-bg), 0.4); }
-  .bonus-popup .color-main-btn { background: var(--cta-bg); }
-  .color-main-btn { color: var(--color-main-btn); box-shadow: 0 0 10px var(--primary); }
+  .s1x9irbmrhcz { background: transparent; border: 1px solid var(--primary); color: var(--primary); }
+  .s1x9irbmrhcz:hover { background: var(--primary); color: var(--primary-foreground); }
+  .dljudefjsar3 { background: var(--button-bg); color: var(--button-text-color); }
+  .dljudefjsar3:hover { opacity: 0.9; }
+  .eenexrqbb2cl { padding: 1rem 2rem; font-size: 1.125rem; }
+  .q6g9kvh2xp2p { background: var(--cta-bg); box-shadow: 0 0 30px hsla(var(--button-bg), 0.4); }
+  .f83i0qxb9c4e .ptk2wtaxk8wa { background: var(--cta-bg); }
+  .ptk2wtaxk8wa { color: var(--color-main-btn); box-shadow: 0 0 10px var(--primary); }
 
-  .nav-content {
+  .cz79trkbjne1 {
     display: flex; align-items: center; justify-content: center; gap: 2rem;
     overflow-x: auto; color: var(--primary);
   }
-  .nav-content li { list-style-type: none; }
-  .menu-item { position: relative; }
-  .nav-link {
+  .cz79trkbjne1 li { list-style-type: none; }
+  .manu7bobrtts { position: relative; }
+  .diquz30bc8oz {
     color: var(--muted-foreground); text-decoration: none; font-weight: 500;
     white-space: nowrap; transition: color 0.3s; display: flex; align-items: center; gap: 0.25rem;
   }
-  .nav-link:hover { color: var(--primary); }
-  .menu-arrow { font-size: 10px; transition: transform 0.3s; }
-  .menu-item:hover .menu-arrow { transform: rotate(180deg); }
-  .submenu {
+  .diquz30bc8oz:hover { color: var(--primary); }
+  .df585w8j07sl { font-size: 10px; transition: transform 0.3s; }
+  .manu7bobrtts:hover .df585w8j07sl { transform: rotate(180deg); }
+  .hs0t73wth6rb {
     position: absolute; top: 100%; left: 0; background: var(--secondary);
     border: 1px solid var(--border); border-radius: 8px; padding: 0.5rem 0;
     min-width: 200px; z-index: 1000; opacity: 0; visibility: hidden;
     transform: translateY(-10px); transition: all 0.3s ease;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
   }
-  .menu-item:hover .submenu { opacity: 1; visibility: visible; transform: translateY(0); }
-  .submenu a {
+  .manu7bobrtts:hover .hs0t73wth6rb { opacity: 1; visibility: visible; transform: translateY(0); }
+  .hs0t73wth6rb a {
     display: block; color: var(--muted-foreground); text-decoration: none;
     padding: 0.5rem 1rem; transition: all 0.3s; white-space: nowrap;
   }
-  .submenu a:hover { background: var(--background); color: var(--primary); }
+  .hs0t73wth6rb a:hover { background: var(--background); color: var(--primary); }
 
-  .hero-section {
+  .xyvpqx1qidjk {
     position: relative; width: 100%; height: auto; overflow: hidden;
     padding: 5rem; background-size: cover; background-position: center center;
   }
-  .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .hero-overlay { position: absolute; inset: 0; }
-  .header__gradient {
+  .ydm5dzhow5uh { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .uojcdm52cgpn { position: absolute; inset: 0; }
+  .ro8yobep2cqi {
     position: absolute; background: linear-gradient(180deg, rgba(25, 25, 25, 0.00) 0%, #191919 100%);
     height: 30px; width: 100%; bottom: -1px; left: 0; z-index: 1;
   }
-  .hero-content {
+  .ihydx790tckw {
     position: relative; height: 100%; display: flex; flex-direction: column;
     justify-content: center; max-width: 40rem;
   }
-  .hero-badge {
+  .zqkuvkz1wgev {
     display: inline-block; background: rgba(0, 0, 0, 0.8);
     color: var(--primary); padding: 0.25rem 1rem; border-radius: 9999px;
     font-size: 0.875rem; font-weight: 600; margin-bottom: 1rem; width: fit-content;
   }
-  .hero-background {
+  .patcyan1y3ng {
     background: rgba(0, 0, 0, 0.75); padding: 1.5rem; border-radius: 1rem; margin-bottom: 1rem;
   }
-  .hero-title {
+  .f8z6uxbd3dga {
     font-size: 3.5rem; font-weight: 700; color: var(--primary);
     margin-bottom: 1rem; line-height: 1.1;
   }
-  .hero-subtitle { font-size: 1.25rem; color: var(--primary); margin-bottom: 0.5rem; }
-  .hero-description { color: var(--muted-foreground); margin-bottom: 2rem; }
+  .o5rfchkb8j20 { font-size: 1.25rem; color: var(--primary); margin-bottom: 0.5rem; }
+  .taqf03frm6q7 { color: var(--muted-foreground); margin-bottom: 2rem; }
 
-  .content-section { padding: 2rem 0; background: var(--background); }
+  .gwvtoqskl406 { padding: 2rem 0; background: var(--background); }
 
-  .faq-section { padding: 0 0 4rem 0; background: var(--background); }
-  .faq-section .content-wrapper { line-height: unset; }
-  .faq-title { line-height: 1.25; font-size: 2rem; font-weight: 700; color: var(--primary); text-align: center; }
-  .faq-list { display: flex; flex-direction: column; gap: 1.5rem; }
-  .faq-item {
+  .pqts2sm6dz5j { padding: 0 0 4rem 0; background: var(--background); }
+  .pqts2sm6dz5j .rnne1v56m893 { line-height: unset; }
+  .f2jx5p0hma6v { line-height: 1.25; font-size: 2rem; font-weight: 700; color: var(--primary); text-align: center; }
+  .jss7a8xaazz7 { display: flex; flex-direction: column; gap: 1.5rem; }
+  .txqswj3iufb6 {
     background: var(--card); border-radius: 1.75rem; padding: 1rem; cursor: pointer;
     box-shadow: 0 0 5px var(--primary); transition: all 0.3s ease;
   }
-  .faq-question {
+  .usuj0p94ckl7 {
     font-size: 1.125rem; font-weight: 700; color: var(--primary);
     display: flex; justify-content: space-between; align-items: center;
     cursor: pointer; transition: background 0.3s ease;
   }
-  .faq-question:hover { background-color: var(--secondary); }
-  .faq-answer {
+  .usuj0p94ckl7:hover { background-color: var(--secondary); }
+  .fti5ons877nl {
     padding: 0; color: var(--muted-foreground); line-height: 1.6;
     height: 0; overflow: hidden; opacity: 0;
     transition: height 0.3s ease-out, opacity 0.3s ease-out; max-height: 1000px;
   }
-  .faq-answer.open { height: auto; opacity: 1; }
-  .faq-toggle-icon { display: flex; margin-left: 1rem; transition: transform 0.3s ease; }
-  .faq-toggle-icon svg { transition: transform 0.3s ease; }
-  .faq-toggle-icon.open { transform: rotate(180deg); }
-  .content-wrapper {
+  .fti5ons877nl.utkeqscq4aw5 { height: auto; opacity: 1; }
+  .lugv7uj238qi { display: flex; margin-left: 1rem; transition: transform 0.3s ease; }
+  .lugv7uj238qi svg { transition: transform 0.3s ease; }
+  .lugv7uj238qi.utkeqscq4aw5 { transform: rotate(180deg); }
+  .rnne1v56m893 {
     max-width: none; margin: 0 auto; padding: 0 2rem; color: var(--foreground);
     line-height: 1.5; font-size: 1rem;
   }
-  .content-wrapper h1, .content-wrapper h2, .content-wrapper h3, .content-wrapper h4 {
+  .rnne1v56m893 h1, .rnne1v56m893 h2, .rnne1v56m893 h3, .rnne1v56m893 h4 {
     line-height: 1.25;
     color: var(--primary); margin: 1.5rem 0 0.75rem; font-weight: 700; text-align: center;
   }
-  .content-wrapper h1 { font-size: 2.5rem; }
-  .content-wrapper h2 { font-size: 2rem; }
-  .content-wrapper h3 { font-size: 1.5rem; }
-  .content-wrapper p {
+  .rnne1v56m893 h1 { font-size: 2.5rem; }
+  .rnne1v56m893 h2 { font-size: 2rem; }
+  .rnne1v56m893 h3 { font-size: 1.5rem; }
+  .rnne1v56m893 p {
     margin-bottom: 1rem; color: var(--muted-foreground);
     line-height: 1.5; font-size: 1rem; font-weight: 200;
   }
-  .content-wrapper a { color: var(--button-bg); text-decoration: underline; }
-  .content-wrapper a:hover { opacity: 0.8; }
+  .rnne1v56m893 a { color: var(--button-bg); text-decoration: underline; }
+  .rnne1v56m893 a:hover { opacity: 0.8; }
   /* Внутрішня перелінковка — кольором заголовків */
-  .content-wrapper a[href^="/"], .content-wrapper a[href^="#"] { color: var(--primary); }
-  .content-wrapper img {
+  .rnne1v56m893 a[href^="/"], .rnne1v56m893 a[href^="#"] { color: var(--primary); }
+  .rnne1v56m893 img {
     display: block; max-width: 100%; height: auto; object-fit: contain; border-radius: 0.5rem;
   }
-  .content-wrapper ul, .content-wrapper ol {
+  .rnne1v56m893 ul, .rnne1v56m893 ol {
     margin: 1rem 0; padding-left: 1.25rem; color: var(--muted-foreground);
   }
-  .content-wrapper li { margin-bottom: 0.25rem; }
-  .content-wrapper table {
+  .rnne1v56m893 li { margin-bottom: 0.25rem; }
+  .rnne1v56m893 table {
     width: 100%; border-collapse: separate; border-spacing: 0; margin: 1rem 0;
     background: var(--background); border-radius: 10px; overflow: hidden;
   }
-  .content-wrapper thead th {
+  .rnne1v56m893 thead th {
     background: var(--secondary); color: var(--primary); text-align: left;
     font-weight: 700; font-size: 1rem; line-height: 1.4; padding: 1rem;
   }
-  .content-wrapper tbody td {
+  .rnne1v56m893 tbody td {
     color: var(--muted-foreground); font-size: 1.05rem; line-height: 1.45;
     padding: 0.95rem 1rem; vertical-align: top; transition: background-color 0.2s ease;
   }
-  .content-wrapper thead tr { border-bottom: 1px solid var(--border); }
-  .content-wrapper tbody tr:not(:last-child) td { border-bottom: 1px solid var(--border); }
-  .content-wrapper tbody tr:hover td {
+  .rnne1v56m893 thead tr { border-bottom: 1px solid var(--border); }
+  .rnne1v56m893 tbody tr:not(:last-child) td { border-bottom: 1px solid var(--border); }
+  .rnne1v56m893 tbody tr:hover td {
     background: var(--secondary); box-shadow: inset 0 0 0 9999px rgba(255, 255, 255, 0.06);
     color: var(--foreground);
   }
-  .content-wrapper blockquote {
+  .rnne1v56m893 blockquote {
     border-left: 4px solid var(--primary); padding-left: 1.5rem;
     margin: 1.5rem 0; font-style: italic; color: var(--muted-foreground);
   }
 
-  .site-footer {
+  .ti7l7z2qmdcp {
     background: var(--secondary); border-top: 1px solid var(--border); padding: 2rem 0 7rem 0;
   }
-  .footer-content { display: flex; flex-direction: column; gap: 1.5rem; }
-  .footer-top {
+  .e23656zdufga { display: flex; flex-direction: column; gap: 1.5rem; }
+  .nr6x35gcziyc {
     display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem;
   }
-  .footer-certifications { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
-  .footer-certification-link { display: flex; align-items: center; line-height: 0; transition: opacity 0.2s ease; }
-  .footer-certification-link:hover { opacity: 0.8; }
-  .footer-certification-image { display: block; max-width: 160px; max-height: 42px; object-fit: contain; }
-  .cert-item { display: flex; align-items: center; gap: 0.5rem; color: var(--muted-foreground); font-size: 0.875rem; }
-  .age-badge {
+  .gycms8hczntb { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+  .fd8mwoo1h6t4 { display: flex; align-items: center; line-height: 0; transition: opacity 0.2s ease; }
+  .fd8mwoo1h6t4:hover { opacity: 0.8; }
+  .oxxyae0oleot { display: block; max-width: 160px; max-height: 42px; object-fit: contain; }
+  .vp9rk0fsxa78 { display: flex; align-items: center; gap: 0.5rem; color: var(--muted-foreground); font-size: 0.875rem; }
+  .z1lsgivfx1ow {
     display: flex; align-items: center; justify-content: center; width: 2.5rem; height: 2.5rem;
     border-radius: 50%; border: 2px solid hsl(0 84% 60%); color: hsl(0 84% 60%);
     font-weight: 700; font-size: 0.875rem;
   }
-  .footer-links { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
-  .footer-link {
+  .vi1y02kxck1g { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+  .vf3m4v29o9hi {
     color: var(--muted-foreground); text-decoration: none; font-size: 0.875rem; transition: color 0.3s;
   }
-  .footer-link:hover { color: var(--primary); }
-  .footer-menu-item { position: relative; list-style-type: none; }
-  .footer-submenu {
+  .vf3m4v29o9hi:hover { color: var(--primary); }
+  .nxivracof0ok { position: relative; list-style-type: none; }
+  .meqg5a9xwyfm {
     position: absolute; top: 100%; left: 0; background: var(--secondary);
     border-radius: 8px; padding: 0.5rem 0; min-width: 160px; z-index: 1000;
     opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all 0.3s ease;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
   }
-  .footer-menu-item:hover .footer-submenu { opacity: 1; visibility: visible; transform: translateY(0); }
-  .footer-submenu a {
+  .nxivracof0ok:hover .meqg5a9xwyfm { opacity: 1; visibility: visible; transform: translateY(0); }
+  .meqg5a9xwyfm a {
     display: block; color: var(--muted-foreground); text-decoration: none;
     padding: 0.5rem 1rem; transition: all 0.3s; white-space: nowrap;
   }
-  .footer-submenu a:hover { background: var(--background); color: var(--primary); }
-  .footer-bottom { padding-top: 1.5rem; border-top: 1px solid var(--border); text-align: center; }
-  .footer-copyright { color: var(--muted-foreground); font-size: 0.875rem; }
+  .meqg5a9xwyfm a:hover { background: var(--background); color: var(--primary); }
+  .ch682pj46vrh { padding-top: 1.5rem; border-top: 1px solid var(--border); text-align: center; }
+  .dqcd038bhafx { color: var(--muted-foreground); font-size: 0.875rem; }
 
-  .bonus-popup {
+  .f83i0qxb9c4e {
     position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
     background: var(--card); border-top: 1px solid hsla(var(--primary), 0.3);
     box-shadow: 0 -2px 15px var(--primary); animation: slideUp 0.3s ease-out;
   }
-  .bonus-popup.hidden { display: none; }
+  .f83i0qxb9c4e.debl01utnzyu { display: none; }
 
   @keyframes slideUp {
     from { transform: translateY(100%); }
     to { transform: translateY(0); }
   }
 
-  .popup-content {
+  .tqs4culldclt {
     display: flex; align-items: center; justify-content: space-between;
     padding: 1rem; gap: 1rem;
   }
 
-  .popup-text {
+  .quihjcrwvxko {
     font-size: 1.125rem; font-weight: 700; color: var(--primary);
     flex: 1; text-align: center;
   }
 
-  .popup-buttons { display: flex; align-items: center; gap: 0.5rem; }
+  .icx24549yhut { display: flex; align-items: center; gap: 0.5rem; }
 
-  .btn-close {
+  .cwe9ddp73fq8 {
     padding: 0.25rem; color: var(--muted-foreground); background: transparent;
     border: none; cursor: pointer; transition: color 0.3s;
   }
-  .btn-close:hover { color: var(--foreground); }
+  .cwe9ddp73fq8:hover { color: var(--foreground); }
 
   /* Mobile: side paddings halved */
   @media (max-width: 768px) {
-    .container { padding: 0 0.5rem; }
-    .slots-grid, .bonuses-grid, .content-wrapper { padding: 0 1rem; }
-    .hero-background { padding: 1.5rem 0.75rem; }
-    .slider-btn-left { left: -0.5rem; }
-    .slider-btn-right { right: -0.5rem; }
+    .djb37np9zml7 { padding: 0 0.5rem; }
+    .ixtegexzp6zw, .ksf4nr4m1xqi, .rnne1v56m893 { padding: 0 1rem; }
+    .patcyan1y3ng { padding: 1.5rem 0.75rem; }
+    .a0dsugw6lhzf { left: -0.5rem; }
+    .n4ay5ewwoveb { right: -0.5rem; }
   }
 
   @media (max-width: 768px) {
     html, body { overflow-x: hidden; }
-    .site-header {
+    .s6ybhtqla0y3 {
       position: fixed; top: 0; left: 0; right: 0;
       backdrop-filter: none; z-index: 6000;
     }
-    .site-header + * { margin-top: 150px; }
-    .header-content {
+    .s6ybhtqla0y3 + * { margin-top: 150px; }
+    .xzeeyg9guajf {
       position: relative; flex-direction: column; justify-content: center;
       gap: 0.75rem; padding: 1rem 3.25rem 1rem;
     }
-    .header-content .logo { justify-content: center; }
-    .header-buttons { justify-content: center; flex-wrap: wrap; order: 2; }
-    .burger-button {
+    .xzeeyg9guajf .ac4k2askz4bi { justify-content: center; }
+    .z6w7ayeubh1v { justify-content: center; flex-wrap: wrap; order: 2; }
+    .og0ydehq2c7o {
       display: flex; position: absolute; top: 1rem; right: 0; z-index: 1001;
     }
-    .nav-bar {
+    .y6pi6iir113c {
       position: fixed; top: 0; right: -100%; bottom: 0;
       width: min(82vw, 320px); height: 100vh; min-height: 100dvh; max-height: 100dvh;
       padding: 4.5rem 1.25rem 1.25rem;
@@ -482,37 +482,37 @@ const styles = `
       box-shadow: -18px 0 40px rgba(0, 0, 0, 0.35);
       transition: right 0.25s ease; z-index: 5000; isolation: isolate; overflow-y: auto;
     }
-    .nav-bar::before {
+    .y6pi6iir113c::before {
       content: ''; position: absolute; inset: 0;
       background: color-mix(in srgb, var(--secondary) 92%, #000); z-index: -1;
     }
-    .nav-bar.open { right: 0; }
-    .nav-close { display: flex; position: absolute; top: 1rem; right: 1rem; }
-    .nav-content {
+    .y6pi6iir113c.utkeqscq4aw5 { right: 0; }
+    .znydfcu90wpp { display: flex; position: absolute; top: 1rem; right: 1rem; }
+    .cz79trkbjne1 {
       flex-direction: column; align-items: flex-start; justify-content: flex-start;
       gap: 1rem; overflow: visible; position: relative; z-index: 1;
       background: color-mix(in srgb, var(--secondary) 92%, #000);
     }
-    .menu-item { width: 100%; }
-    .nav-link { width: 100%; font-size: 1.05rem; }
-    .submenu {
+    .manu7bobrtts { width: 100%; }
+    .diquz30bc8oz { width: 100%; font-size: 1.05rem; }
+    .hs0t73wth6rb {
       position: static; min-width: 0; margin-top: 0.5rem; padding: 0 0 0 1rem;
       background: transparent; border: 0; border-radius: 0; box-shadow: none;
       opacity: 1; visibility: visible; transform: none;
     }
-    .hero-section { padding: 2rem 1rem; }
-    .hero-title { font-size: 2.5rem; }
-    .popup-content { padding: 1rem 0; }
-    .popup-content .logo-image { height: 30px; }
-    .popup-text { font-size: 0.775rem; }
-    .popup-content .btn { font-size: 0.75rem; }
-    .content-wrapper { font-size: 1rem; }
-    .content-wrapper table { overflow-x: auto; white-space: nowrap; display: block; text-align: left; }
-    .content-wrapper img {
+    .xyvpqx1qidjk { padding: 2rem 1rem; }
+    .f8z6uxbd3dga { font-size: 2.5rem; }
+    .tqs4culldclt { padding: 1rem 0; }
+    .tqs4culldclt .fn94xx5yubve { height: 30px; }
+    .quihjcrwvxko { font-size: 0.775rem; }
+    .tqs4culldclt .hcl6h0cowz29 { font-size: 0.75rem; }
+    .rnne1v56m893 { font-size: 1rem; }
+    .rnne1v56m893 table { overflow-x: auto; white-space: nowrap; display: block; text-align: left; }
+    .rnne1v56m893 img {
       float: none !important; margin: 1.25rem auto !important;
       max-width: 100%; height: auto;
     }
-    .header-buttons .btn { padding: 0.375rem 1rem; font-size: 0.875rem; }
+    .z6w7ayeubh1v .hcl6h0cowz29 { padding: 0.375rem 1rem; font-size: 0.875rem; }
   }
 `
 
@@ -766,22 +766,22 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
       <style dangerouslySetInnerHTML={{ __html: styles }} />
 
       <div>
-        <header className="site-header">
-          <div className="container">
-            <div className="header-content">
-              <div className="logo">
+        <header className="s6ybhtqla0y3">
+          <div className="djb37np9zml7">
+            <div className="xzeeyg9guajf">
+              <div className="ac4k2askz4bi">
                 <a href={normalizeUrl(urlSite)}>
                   {getMediaUrl(page.logo || site.logo) ? (
-                    <img src={getMediaUrl(page.logo || site.logo)} alt={getMediaAlt(page.logo, getMediaAlt(site.logo, siteName))} className="logo-image" />
+                    <img src={getMediaUrl(page.logo || site.logo)} alt={getMediaAlt(page.logo, getMediaAlt(site.logo, siteName))} className="fn94xx5yubve" />
                   ) : (
-                    <span className="logo-text">{siteName}</span>
+                    <span className="xk2qvgajj2s0">{siteName}</span>
                   )}
                 </a>
               </div>
-              <nav className={`nav-bar ${isMobileMenuOpen ? 'open' : ''}`}>
+              <nav className={`y6pi6iir113c ${isMobileMenuOpen ? 'utkeqscq4aw5' : ''}`}>
                 <button
                   type="button"
-                  className="nav-close"
+                  className="znydfcu90wpp"
                   aria-label="Close menu"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
@@ -789,15 +789,15 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
                   </svg>
                 </button>
-                <ul className="nav-content">
+                <ul className="cz79trkbjne1">
                   {headerMenu.map((item, index) => (
-                    <li key={item.id || index} className="menu-item">
-                      <a href={item.link && item.link.trim() ? item.link : redirectLink} className="nav-link">
+                    <li key={item.id || index} className="manu7bobrtts">
+                      <a href={item.link && item.link.trim() ? item.link : redirectLink} className="diquz30bc8oz">
                         {item.label}
-                        {item.submenu && item.submenu.length > 0 && <span className="menu-arrow">{'\u25BC'}</span>}
+                        {item.submenu && item.submenu.length > 0 && <span className="df585w8j07sl">{'\u25BC'}</span>}
                       </a>
                       {item.submenu && item.submenu.length > 0 && (
-                        <div className="submenu">
+                        <div className="hs0t73wth6rb">
                           {item.submenu.map((subitem, subindex) => (
                             <a
                               key={subitem.id || subindex}
@@ -812,21 +812,21 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
                   ))}
                 </ul>
               </nav>
-              <div className="header-buttons">
+              <div className="z6w7ayeubh1v">
                 {loginText && (
-                  <button className="btn btn-outline" onClick={() => { window.location.href = redirectLink }}>
+                  <button className="hcl6h0cowz29 s1x9irbmrhcz" onClick={() => { window.location.href = redirectLink }}>
                     {loginText}
                   </button>
                 )}
                 {registerText && (
-                  <button className="btn btn-primary" onClick={() => { window.location.href = redirectLink }}>
+                  <button className="hcl6h0cowz29 dljudefjsar3" onClick={() => { window.location.href = redirectLink }}>
                     {registerText}
                   </button>
                 )}
               </div>
               <button
                 type="button"
-                className="burger-button"
+                className="og0ydehq2c7o"
                 aria-label="Open menu"
                 aria-expanded={isMobileMenuOpen}
                 onClick={() => setIsMobileMenuOpen(true)}
@@ -841,29 +841,29 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
 
         <main>
         <section
-          className="hero-section"
+          className="xyvpqx1qidjk"
           style={{
             backgroundImage: backgroundImage
               ? `url(${backgroundImage})`
               : `linear-gradient(135deg, var(--secondary) 0%, var(--background) 100%)`,
           }}
         >
-          <div className="header__gradient"></div>
-          <div className="hero-bg"></div>
-          <div className="hero-overlay"></div>
-          <div className="container">
-            <div className="hero-content">
-              {heroBadge && <span className="hero-badge">{heroBadge}</span>}
-              <div className="hero-background">
-                <h1 className="hero-title">{heroTitle}</h1>
-                {heroSubtitle && <p className="hero-subtitle">{heroSubtitle}</p>}
+          <div className="ro8yobep2cqi"></div>
+          <div className="ydm5dzhow5uh"></div>
+          <div className="uojcdm52cgpn"></div>
+          <div className="djb37np9zml7">
+            <div className="ihydx790tckw">
+              {heroBadge && <span className="zqkuvkz1wgev">{heroBadge}</span>}
+              <div className="patcyan1y3ng">
+                <h1 className="f8z6uxbd3dga">{heroTitle}</h1>
+                {heroSubtitle && <p className="o5rfchkb8j20">{heroSubtitle}</p>}
                 {(page.tagline || site.tagline) && (
-                  <p className="hero-description">{page.tagline || site.tagline}</p>
+                  <p className="taqf03frm6q7">{page.tagline || site.tagline}</p>
                 )}
               </div>
               {ctaText && (
                 <button
-                  className="btn btn-primary btn-lg btn-hero color-main-btn"
+                  className="hcl6h0cowz29 dljudefjsar3 eenexrqbb2cl q6g9kvh2xp2p ptk2wtaxk8wa"
                   onClick={() => { window.location.href = redirectLink }}
                 >
                   {ctaText}
@@ -874,32 +874,32 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
         </section>
 
         {processedContent && (
-          <section className="content-section">
-            <div className="container">
-              <div className="content-wrapper" dangerouslySetInnerHTML={{ __html: wrapH2Sections(cleanInternalLinks(processedContent, data.url || data.name)) }} />
+          <section className="gwvtoqskl406">
+            <div className="djb37np9zml7">
+              <div className="rnne1v56m893" dangerouslySetInnerHTML={{ __html: wrapH2Sections(cleanInternalLinks(processedContent, data.url || data.name)) }} />
             </div>
           </section>
         )}
 
         {faqs.length > 0 && (
-          <section id="faq" className="faq-section">
-            <div className="container">
-              <div className="content-wrapper">
-                {faqTitle && <h2 className="faq-title">{faqTitle}</h2>}
-                <div className="faq-list">
+          <section id="faq" className="pqts2sm6dz5j">
+            <div className="djb37np9zml7">
+              <div className="rnne1v56m893">
+                {faqTitle && <h2 className="f2jx5p0hma6v">{faqTitle}</h2>}
+                <div className="jss7a8xaazz7">
                   {faqs.map((item, index) => {
                     const isOpen = openFaqIndex === index
                     return (
-                      <div key={item.id || index} className="faq-item">
-                        <div className="faq-question" onClick={() => setOpenFaqIndex(isOpen ? null : index)}>
+                      <div key={item.id || index} className="txqswj3iufb6">
+                        <div className="usuj0p94ckl7" onClick={() => setOpenFaqIndex(isOpen ? null : index)}>
                           {item.question}
-                          <span className={`faq-toggle-icon ${isOpen ? 'open' : ''}`}>
+                          <span className={`lugv7uj238qi ${isOpen ? 'utkeqscq4aw5' : ''}`}>
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                               <path d="m6 9 6 6 6-6"></path>
                             </svg>
                           </span>
                         </div>
-                        <div className={`faq-answer ${isOpen ? 'open' : ''}`}>{item.answer}</div>
+                        <div className={`fti5ons877nl ${isOpen ? 'utkeqscq4aw5' : ''}`}>{item.answer}</div>
                       </div>
                     )
                   })}
@@ -911,44 +911,44 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
 
         </main>
 
-        <footer className="site-footer">
-          <div className="container">
-            <div className="footer-content">
-              <div className="footer-top">
-                <div className="logo">
+        <footer className="ti7l7z2qmdcp">
+          <div className="djb37np9zml7">
+            <div className="e23656zdufga">
+              <div className="nr6x35gcziyc">
+                <div className="ac4k2askz4bi">
                   <a href={normalizeUrl(urlSite)}>
                     {getMediaUrl(page.logo || site.logo) ? (
-                      <img src={getMediaUrl(page.logo || site.logo)} alt={getMediaAlt(page.logo, getMediaAlt(site.logo, siteName))} className="logo-image" />
+                      <img src={getMediaUrl(page.logo || site.logo)} alt={getMediaAlt(page.logo, getMediaAlt(site.logo, siteName))} className="fn94xx5yubve" />
                     ) : (
-                      <span className="logo-text">{siteName}</span>
+                      <span className="xk2qvgajj2s0">{siteName}</span>
                     )}
                   </a>
                 </div>
-                <div className="footer-certifications">
+                <div className="gycms8hczntb">
                   {footerImages.length > 0 ? (
                     footerImages.map((item, index) => (
-                      <a key={item.id || index} href={item.link || '#'} className="footer-certification-link" target="_blank" rel="nofollow">
-                        <img src={item.imageUrl} alt={item.imageAlt} className="footer-certification-image" />
+                      <a key={item.id || index} href={item.link || '#'} className="fd8mwoo1h6t4" target="_blank" rel="nofollow">
+                        <img src={item.imageUrl} alt={item.imageAlt} className="oxxyae0oleot" />
                       </a>
                     ))
                   ) : (
                     <>
-                      <div className="cert-item">FairPlay</div>
-                      <div className="age-badge">18+</div>
+                      <div className="vp9rk0fsxa78">FairPlay</div>
+                      <div className="z1lsgivfx1ow">18+</div>
                     </>
                   )}
                 </div>
-                <div className="footer-links">
+                <div className="vi1y02kxck1g">
                   {footerMenu.map((item, index) => (
-                    <div key={item.id || index} className="footer-menu-item">
+                    <div key={item.id || index} className="nxivracof0ok">
                       <a
                         href={item.link && item.link.trim() ? item.link : redirectLink}
-                        className="footer-link"
+                        className="vf3m4v29o9hi"
                       >
                         {item.label}
                       </a>
                       {item.submenu && item.submenu.length > 0 && (
-                        <div className="footer-submenu">
+                        <div className="meqg5a9xwyfm">
                           {item.submenu.map((subitem, subindex) => (
                             <a
                               key={subitem.id || subindex}
@@ -963,8 +963,8 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
                   ))}
                 </div>
               </div>
-              <div className="footer-bottom">
-                <p className="footer-copyright">
+              <div className="ch682pj46vrh">
+                <p className="dqcd038bhafx">
                   {site.footer_text || `© ${year}. All rights reserved. ${siteName}.`}
                 </p>
               </div>
@@ -973,27 +973,27 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
         </footer>
 
         {(popupText || popupButtonText || popupLogo) && (
-          <div className={`bonus-popup ${showPopup ? '' : 'hidden'}`}>
-            <div className="container">
-              <div className="popup-content">
+          <div className={`f83i0qxb9c4e ${showPopup ? '' : 'debl01utnzyu'}`}>
+            <div className="djb37np9zml7">
+              <div className="tqs4culldclt">
                 {popupLogo && (
-                  <div className="logo">
-                    <img src={popupLogo} alt={getMediaAlt(page.popup_logo, getMediaAlt(site.popup_logo, 'Logo'))} className="logo-image" />
+                  <div className="ac4k2askz4bi">
+                    <img src={popupLogo} alt={getMediaAlt(page.popup_logo, getMediaAlt(site.popup_logo, 'Logo'))} className="fn94xx5yubve" />
                   </div>
                 )}
-                {popupText && <div className="popup-text">{popupText}</div>}
+                {popupText && <div className="quihjcrwvxko">{popupText}</div>}
 
-                <div className="popup-buttons">
+                <div className="icx24549yhut">
                   {popupButtonText && (
                     <button
-                      className="btn btn-primary color-main-btn"
+                      className="hcl6h0cowz29 dljudefjsar3 ptk2wtaxk8wa"
                       onClick={() => { window.location.href = redirectLink }}
                     >
                       {popupButtonText}
                     </button>
                   )}
                   <button
-                    className="btn-close"
+                    className="cwe9ddp73fq8"
                     onClick={() => {
                       setShowPopup(false)
                       setIsPopupDismissed(true)
