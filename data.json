@@ -836,14 +836,14 @@
       "openInNewTab": false
     },
     {
-      "link": "/play/",
-      "label": "Política KYC y AML",
+      "link": "/politica-de-privacidad/",
+      "label": "Política de Privacidad",
       "submenu": [],
       "openInNewTab": false
     },
     {
       "link": "/play/",
-      "label": "Política de Privacidad",
+      "label": "Política KYC y AML",
       "submenu": [],
       "openInNewTab": false
     }
@@ -925,8 +925,8 @@
     }
   ],
   "url": "magic365-argentina.org",
-  "_generated_at": "2026-12-18T10:40:44.245Z",
+  "_generated_at": "2026-12-18T10:42:30.821Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-18T10:40:45.043Z",
-  "_deploy_trigger": "n7j5mi"
+  "_last_deploy": "2026-12-18T10:42:31.697Z",
+  "_deploy_trigger": "hdsy5"
 }
