@@ -325,7 +325,7 @@
       "openInNewTab": false
     },
     {
-      "link": "/play/",
+      "link": "/terminos-y-condiciones/",
       "label": "Términos y Condiciones",
       "submenu": [],
       "openInNewTab": false
@@ -420,8 +420,8 @@
     }
   ],
   "url": "magic365-argentina.org",
-  "_generated_at": "2026-12-18T09:53:45.063Z",
+  "_generated_at": "2026-12-18T09:55:37.986Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-18T09:53:45.795Z",
-  "_deploy_trigger": "hzhep"
+  "_last_deploy": "2026-12-18T09:55:38.842Z",
+  "_deploy_trigger": "avfwt"
 }
